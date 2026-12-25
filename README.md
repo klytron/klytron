@@ -15,7 +15,6 @@
 
 I architect resilient, scalable systems that reduce operational bottlenecks and deliver measurable business outcomes, from custom multi-tenant SaaS platforms to autonomous AI pipelines and low-downtime cloud infrastructure.
 
-- 🏢 Founder & Lead Architect at **LAWEITECH Company Limited**
 - 🧠 Deep in **Agentic AI**: multi-agent systems, RAG, LLM orchestration, MCP integrations
 - 📡 Built and ran ScrybaSMS, a global SMS platform: **22K+ users served** and **450K+ messages** ([case study](https://www.klytron.com/portfolio/scrybasms-messaging-platform))
 - 📦 Maintaining **4 open-source Laravel and PHP packages** on Packagist ([see all four](https://www.klytron.com/portfolio/my-4-laravel-packages))
