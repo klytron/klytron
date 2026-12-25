@@ -18,7 +18,7 @@ I architect resilient, scalable systems that reduce operational bottlenecks and 
 - 🧠 Deep in **Agentic AI**: multi-agent systems, RAG, LLM orchestration, MCP integrations
 - 📡 Built and ran ScrybaSMS, a global SMS platform: **22K+ users served** and **450K+ messages** ([case study](https://www.klytron.com/portfolio/scrybasms-messaging-platform))
 - 📦 Maintaining **4 open-source Laravel and PHP packages** on Packagist ([see all four](https://www.klytron.com/portfolio/my-4-laravel-packages))
-- 🎓 Pursuing a **BSc in Computer Science** at University of the People (expected 2028)
+- 🎓 Pursuing a **BSc in Computer Science** at University of the People
 - 💬 Ask me about **SaaS architecture, agentic AI workflows, application rescue, low-downtime deployment**
 - 📫 Work with me: **[klytron.com/contact](https://www.klytron.com/contact)**
 
